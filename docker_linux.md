@@ -1,1 +1,56 @@
 # Instalação de Docker no Linux
+
+### Primeiro passo:
+* Antes de intalar o Docker, você tem que verificar se está usando a versão certa do Kernel linux
+* Docker foi designado a rodar no linux kernel versão 3.8 ou maior
+* Para verificar qual a versão de seu linux,use o seguinte comando:
+     * `uname -a`
+     * uname: esse método retorna informações do sistema linux
+     * -a: é usado para verificar se a informação realmente foi entregue
+     * A informação entregue será: 
+          * nome do kernel(normalmente é linux)
+          * nome do nodo(normalmente o segundo nome que aparece no terminal)
+          * versão do kernel(**É A PARTE IMPORTANTE**)
+          * maquina
+          * processador
+          * plataforma do hardware
+          * sistema operacional
+    * No meu caso, a versão do meu kernel é **4.8.0-53** que é maior que 3.8 então posso utilizar o docker
+
+### Segundo passo:
+
+* Faça um update de seu sistema operacional:
+     * `sudo apt-get update`
+     * **sudo** serve para utilizar as permições de administrador para fazer a atualização
+
+
+### Terceiro passo:
+
+* Agora nós iremos instalar os certificador requeridos para funcionar o site do Docker para fazer Download dos pacotes necessários do docker, que se pode fazer com o seguinte comando:
+    * `sudo apt-get install apt-transport-https ca-certificates`
+
+### Quarto passo:
+
+* Agora iremos adicionar a chave GPG
+* GPG serve para assegurar que todos os dados estão encriptados quando formos fazer download dos pacotes do Docker
+* O próximo comando irá fazer download da chave com o ID **58118E89F3A912897C070ADBF76221572C52609D**
+* Esse ID veio do keyserver hkp://ha.pool.sks-keyservers.net:80 e adiciona um adv keychain
+* Essa chave em particular é requerida para o download do pacotes do Docker
+* Para usar ela, use o seguinte comando:
+```shell
+sudo apt-key adv \ --keyserver hkp://ha.pool.sks-keyservers.net:80 \ --recv-keys 58118E89F3A912897C070ADBF76221572C52609D
+```
+
+### Quinto passo:
+
+* Dependendo da versão do **ubuntu** que estiver usando, você tem que adicionar o site do docker.list para o apt package manager, para que se possa detectar os pacotes do Docker do Site do Docker e possa fazer download
+* Use o seguinte comando:
+```shell
+echo "deb https://apt.dockerproject.org/repo ubuntu-trusty main" | sudo tee /etc/apt/sources.list.d/docker.list
+```
+* **Faça um update como no passo 2**
+
+### Sexto passo:
+
+* Se quiser verificar se o package manager está apontando para o repositório certo, utilize o seguinte comando:
+   * `apt-cache policy docker-engine`
