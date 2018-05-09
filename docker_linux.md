@@ -1,6 +1,7 @@
 # Instalação de Docker no Linux
 
 ### Primeiro passo:
+_Linux,Ubuntu,..._
 * Antes de intalar o Docker, você tem que verificar se está usando a versão certa do Kernel linux
 * Docker foi designado a rodar no linux kernel versão 3.8 ou maior
 * Para verificar qual a versão de seu linux,use o seguinte comando:
@@ -18,19 +19,19 @@
     * No meu caso, a versão do meu kernel é **4.8.0-53** que é maior que 3.8 então posso utilizar o docker
 
 ### Segundo passo:
-
+_Linux,Ubuntu,..._
 * Faça um update de seu sistema operacional:
      * `sudo apt-get update`
      * **sudo** serve para utilizar as permições de administrador para fazer a atualização
 
 
 ### Terceiro passo:
-
+_Ubuntu_
 * Agora nós iremos instalar os certificador requeridos para funcionar o site do Docker para fazer Download dos pacotes necessários do docker, que se pode fazer com o seguinte comando:
     * `sudo apt-get install apt-transport-https ca-certificates`
 
 ### Quarto passo:
-
+_Linux,Ubuntu,..._
 * Agora iremos adicionar a chave GPG
 * GPG serve para assegurar que todos os dados estão encriptados quando formos fazer download dos pacotes do Docker
 * O próximo comando irá fazer download da chave com o ID **58118E89F3A912897C070ADBF76221572C52609D**
@@ -42,7 +43,7 @@ sudo apt-key adv \ --keyserver hkp://ha.pool.sks-keyservers.net:80 \ --recv-keys
 ```
 
 ### Quinto passo:
-
+_Ubuntu_
 * Dependendo da versão do **ubuntu** que estiver usando, você tem que adicionar o site do docker.list para o apt package manager, para que se possa detectar os pacotes do Docker do Site do Docker e possa fazer download
 * Use o seguinte comando:
 ```shell
@@ -51,18 +52,29 @@ echo "deb https://apt.dockerproject.org/repo ubuntu-trusty main" | sudo tee /etc
 * **Faça um update como no passo 2**
 
 ### Sexto passo:
-
+_Ubuntu_
 * Se quiser verificar se o package manager está apontando para o repositório certo, utilize o seguinte comando:
    * `apt-cache policy docker-engine`
 * Na saida do código, tem que aparecer o link para https://apt.dockerproject.org/repo/
 * **No Final. faça um update como no passo 2**
 
-### Setimo passo:
 
+_Linux_
+* No linux temos que dizer para onde o package maager tem que olhar
+* o Comando para o Linux é:
+    * `sudo apt-add-repository 'deb https://apt.dockerproject.org/repo ubuntu-xenial main'`
+
+### Setimo passo:
+_Ubuntu_
 * Se estiver usando o **Ubuntu**, você precisa baixar o pacote de imagem do linux para poder usar o aufs storage driver.
 * aufs storage driver é usado para novas versões de Docker
 * Para baixar,use o seguinte comando:
     * `sudo apt-get install linux-image-extra-$(uname -r) linux-image-extra-virtual`
+
+_Linux_
+* No linux usamos o seguinte comando:
+    * `sudo apt install linux-image-generic linux-image-extra-virtual`
+* Depois de instalado faça um **Reboot do sistema:** `sudo reboot`
 
 ### Oitavo passo:
 
