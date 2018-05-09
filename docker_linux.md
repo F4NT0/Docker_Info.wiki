@@ -54,3 +54,28 @@ echo "deb https://apt.dockerproject.org/repo ubuntu-trusty main" | sudo tee /etc
 
 * Se quiser verificar se o package manager está apontando para o repositório certo, utilize o seguinte comando:
    * `apt-cache policy docker-engine`
+* Na saida do código, tem que aparecer o link para https://apt.dockerproject.org/repo/
+* **No Final. faça um update como no passo 2**
+
+### Setimo passo:
+
+* Se estiver usando o **Ubuntu**, você precisa baixar o pacote de imagem do linux para poder usar o aufs storage driver.
+* aufs storage driver é usado para novas versões de Docker
+* Para baixar,use o seguinte comando:
+    * `sudo apt-get install linux-image-extra-$(uname -r) linux-image-extra-virtual`
+
+### Oitavo passo:
+
+* Agora **Iremos baixar o Docker**
+* Para baixar o Docker usamos o seguinte comando:
+    * `sudo apt-get install -y docker-engine`
+* com esse comando ira baixar a imagem da docker-engine do docker website e irá instalar em seu sistema
+
+### Nono passo:
+
+* Agora iremos verificar se conseguimos baixar e qual a versão de nosso Docker
+* utilizamos o seguinte comando:
+    * `sudo docker version`
+* Ele irá entregar as informações do cliente e do servidor
+* Para saber mais informações do docker, utilize o seguinte comando:
+     * `sudo docker info`
