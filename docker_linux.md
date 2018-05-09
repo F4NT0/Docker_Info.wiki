@@ -89,11 +89,16 @@ _Linux_
 * O seguinte comando irá baixar o Docker:
     * `sudo apt install docker-engine`
 
-### Nono passo:
+### Nono passo: Testando o Docker
 
 * Agora iremos verificar se conseguimos baixar e qual a versão de nosso Docker
 * utilizamos o seguinte comando:
     * `sudo docker version`
 * Ele irá entregar as informações do cliente e do servidor
+
+* Se deseja testar um container em nosso Docker, iremos testar um container hello-world
+* Para rodar para verificar se esta funcionando:
+    * sudo docker run hello-world
+* se aparecer uma mensagem de boas vindas, está funcionando! 
 * Para saber mais informações do docker, utilize o seguinte comando:
      * `sudo docker info`
