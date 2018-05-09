@@ -77,11 +77,17 @@ _Linux_
 * Depois de instalado faça um **Reboot do sistema:** `sudo reboot`
 
 ### Oitavo passo:
-
+_Ubuntu_
 * Agora **Iremos baixar o Docker**
 * Para baixar o Docker usamos o seguinte comando:
     * `sudo apt-get install -y docker-engine`
 * com esse comando ira baixar a imagem da docker-engine do docker website e irá instalar em seu sistema
+
+_Linux_
+* Para instalar no linux, iremos utilizar um comando diferente
+* No linux não só salva mas tambem inicia um daemon e o mantem ativo onde ele sempre inicia quando fizer boot
+* O seguinte comando irá baixar o Docker:
+    * `sudo apt install docker-engine`
 
 ### Nono passo:
 
