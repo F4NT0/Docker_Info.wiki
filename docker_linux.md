@@ -100,7 +100,7 @@ _Linux_
 
 * Se deseja testar um container em nosso Docker, iremos testar um container hello-world
 * Para rodar para verificar se esta funcionando:
-    * sudo docker run hello-world
+    * `sudo docker run hello-world`
 * se aparecer uma mensagem de boas vindas, está funcionando! 
 * Para saber mais informações do docker, utilize o seguinte comando:
      * `sudo docker info`
