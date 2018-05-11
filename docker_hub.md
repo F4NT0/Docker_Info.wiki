@@ -15,9 +15,9 @@
 * Entrando na Página da imagem que deseja, você verá informações sobre a imagem desejada
 * No final da página, na área **Docker Pull Command** está o comando para baixar a imagem do servidor Ubuntu
 * No terminal, utilize o seguinte comando:
-    * `sudo docker pull nomeImagem`
+    * [_`sudo docker pull nomeImagem`_]()
     * nomeImagem é como aparece o nome da imagem no Docker Hub
 ### Passo 4:
 * Para saber se a imagem foi baixada, rode o comando abaixo:
-    * `sudo docker images`
+    * [_`sudo docker images`_]()
     * Este comando lista todas as imagens dentro do seu sistema
