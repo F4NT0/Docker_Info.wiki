@@ -12,7 +12,8 @@ Eis alguns comandos e informações para se mexer com os Containers
 * [_`docker stats ID`_](): comando que informa o **tempo de execução,consumo de um container** pelo seu ID(só precisa das 4 primeiras posições do ID)
 * [_`docker images`_](): comando que **apresenta todas as imagens baixadas** no seu sistema pelo docker
 * [_`docker rm ID`_](): comando para **deletar um container de seu sistema** pelas 4 primeiras posições do ID dela
- 
+* [_`docker rmi ID`_](): comando para **deletar uma imagem de seu sistema** pelas 4 primeiras posições do ID dela
+
 # Baixando Imagens e iniciando um Container
 
 Comando para baixar e iniciar um Container do Ubuntu 16.04:
@@ -48,4 +49,9 @@ Comando para baixar e iniciar um Container do Ubuntu 16.04:
 * para ver se foi commitado: [_`docker images`_]()
 * para rodar o container do commit: [_`docker run -ti nomeCommit`_]()
     * nomeCommit é o nome do commit feito
+
+# Deletando todas as imagens e containers de uma só vez
+
+* [_`docker rm $(docker ps -qa)`_](): **DELETA TODOS OS CONTAINERS DO SEUS SISTEMA**
+* [_`docker rmi $(docker images -q)`_](): **DELETA TODAS AS IMAGENS DE SEU SISTEMA**
  
