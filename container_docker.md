@@ -55,3 +55,11 @@ Comando para baixar e iniciar um Container do Ubuntu 16.04:
 * [_`docker rm $(docker ps -qa)`_](): **DELETA TODOS OS CONTAINERS DO SEUS SISTEMA**
 * [_`docker rmi $(docker images -q)`_](): **DELETA TODAS AS IMAGENS DE SEU SISTEMA**
  
+# Trabalhando com Volumes no Docker
+* Um volume pode ser um diretório localizado fora do sistema de arquivos de um container
+* O docker permite especificar diretórios no container para que possam ser mapeados no sistema do Host
+* Volumes podem ser compartilhados ou reutilizados entre containers
+* utilizamos [_`-v`_]() para informar um diretório no host local que poderá ser acessado no container
+* separamos com dois pontos(:) para separar o que vem do host local e para onde ele vai dentro do container que esta sendo inicializado
+    * um exemplo: [_`docker run -v /dir/:/dir/ nomeImagem`_]()
+    * será criado as duas pastas em cada localização
