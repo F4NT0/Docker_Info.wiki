@@ -63,3 +63,5 @@ Comando para baixar e iniciar um Container do Ubuntu 16.04:
 * separamos com dois pontos(:) para separar o que vem do host local e para onde ele vai dentro do container que esta sendo inicializado
     * um exemplo: [_`docker run -v /dir/:/dir/ nomeImagem`_]()
     * será criado as duas pastas em cada localização
+    * o /dir deve ser toda a localização de onde se deseja colocar a pasta desejada
+    * somente colocando as informações dentro da pasta que ele já é enviado para fora do container e vai para a pasta no computador do Host
