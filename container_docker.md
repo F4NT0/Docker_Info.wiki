@@ -33,12 +33,19 @@ Comando para baixar e iniciar um Container do Ubuntu 16.04:
 
 # Como baixar programas e rodas nas imagens de distro:
 
-* inicie a imagem da distro: [_`docker run -ti distro`_]() (ex: [_`docker run -ti ubuntu`_]():)
+* inicie a imagem da distro: [_`docker run -ti distro`_]() (ex: [_`docker run -ti ubuntu`_]())
 * faça o update da distro que se está usando: (ex: apt-get update)
 * baixe os programas que deseja dentro do container: (ex: apt-get install screenfetch)
 * **Os programas só funcionam enquanto o container rodar, a não ser que se faça um commit do container**
 
 # Fazendo o commit das alterações feitas no Container
 
-
+* pegue o ID do container que se está trabalhando: [_`docker ps -q`_]()
+* fazendo o commit de um container:
+    * [_`docker commit ID nomeCommit`_]()
+         * ID é o id do container
+         * nomeCommit é o nome que iremos utilizar para rodar o container com o programa desejado
+* para ver se foi commitado: [_`docker images`_]()
+* para rodar o container do commit: [_`docker run -ti nomeCommit`_]()
+    * nomeCommit é o nome do commit feito
  
