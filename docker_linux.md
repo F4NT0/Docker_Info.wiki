@@ -6,7 +6,7 @@
 
 ## Abaixo se encontra como instalar o Docker no Linux Mint e no Ubuntu
 
-### Primeiro passo:
+### Primeiro passo: Verificando a versão do Sistema Operacional
 _Linux,Ubuntu,..._
 * Antes de intalar o Docker, você tem que verificar se está usando a versão certa do Kernel linux
 * Docker foi designado a rodar no linux kernel versão 3.8 ou maior
@@ -24,19 +24,19 @@ _Linux,Ubuntu,..._
           * sistema operacional
     * No meu caso, a versão do meu kernel é **4.8.0-53** que é maior que 3.8 então posso utilizar o docker
 
-### Segundo passo:
+### Segundo passo: Update do Sistema Operacional
 _Linux,Ubuntu,..._
 * Faça um update de seu sistema operacional:
      * [_`sudo apt-get update`_]()
      * **sudo** serve para utilizar as permições de administrador para fazer a atualização
 
 
-### Terceiro passo:
+### Terceiro passo: Baixar certificado do Docker
 _Ubuntu_
 * Agora nós iremos instalar os certificador requeridos para funcionar o site do Docker para fazer Download dos pacotes necessários do docker, que se pode fazer com o seguinte comando:
     * [_`sudo apt-get install apt-transport-https ca-certificates`_]()
 
-### Quarto passo:
+### Quarto passo: Adicionar a chave de Encriptação GPG
 _Linux,Ubuntu,..._
 * Agora iremos adicionar a chave GPG
 * GPG serve para assegurar que todos os dados estão encriptados quando formos fazer download dos pacotes do Docker
@@ -47,7 +47,7 @@ _Linux,Ubuntu,..._
 
 [_`sudo apt-key adv \ --keyserver hkp://ha.pool.sks-keyservers.net:80 \ --recv-keys 58118E89F3A912897C070ADBF76221572C52609D`_]()
 
-### Quinto passo:
+### Quinto passo: Conexão do servidor para conseguir os pacotes
 _Ubuntu_
 * Dependendo da versão do **ubuntu** que estiver usando, você tem que adicionar o site do docker.list para o apt package manager, para que se possa detectar os pacotes do Docker do Site do Docker e possa fazer download
 * Use o seguinte comando:
@@ -55,7 +55,7 @@ _Ubuntu_
 [_`echo "deb https://apt.dockerproject.org/repo ubuntu-trusty main" | sudo tee /etc/apt/sources.list.d/docker.list`_]()
 * **Faça um update como no passo 2**
 
-### Sexto passo:
+### Sexto passo: Verificar a conexão com o servidor
 _Ubuntu_
 * Se quiser verificar se o package manager está apontando para o repositório certo, utilize o seguinte comando:
    * [_`apt-cache policy docker-engine`_]()
@@ -68,7 +68,7 @@ _Linux_
 * o Comando para o Linux é:
     * [_`sudo apt-add-repository 'deb https://apt.dockerproject.org/repo ubuntu-xenial main'`_]()
 
-### Setimo passo:
+### Setimo passo: Baixar o pacote de imagem linux
 _Ubuntu_
 * Se estiver usando o **Ubuntu**, você precisa baixar o pacote de imagem do linux para poder usar o aufs storage driver.
 * aufs storage driver é usado para novas versões de Docker
@@ -80,7 +80,7 @@ _Linux_
     * [_`sudo apt install linux-image-generic linux-image-extra-virtual`_]()
 * Depois de instalado faça um **Reboot do sistema:** [_`sudo reboot`_]()
 
-### Oitavo passo:
+### Oitavo passo: Baixando o Docker
 _Ubuntu_
 * Agora **Iremos baixar o Docker**
 * Para baixar o Docker usamos o seguinte comando:
@@ -106,3 +106,11 @@ _Linux_
 * se aparecer uma mensagem de boas vindas, está funcionando! 
 * Para saber mais informações do docker, utilize o seguinte comando:
      * [_`sudo docker info`_]()
+
+### Decimo passo: Criando sala de Super User
+* Para não precisar ter que ficar colocando sudo o tempo todo para rodar o Docker
+* Para rodar o docker no Sistema é preciso ter permição de Administrador
+* Para não precisar sempre ter que colocar sudo nos comando, iremos fazer o seguinte:
+    * **Criar o grupo para permição de Admin**: [_`groupadd docker`_]()
+    * **Adicionando um Usuário no grupo**: [_`gpasswd -a user docker`_]()
+         * Na parte de user você coloca o teu username da conta(se for F4NT0 coloque F4NT0)
