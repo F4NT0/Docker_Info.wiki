@@ -4,12 +4,14 @@
 
 [Instalação no Sistema do Arch Linux](https://github.com/F4NT0/Docker_Info/wiki/arch_docker)
 
+## Abaixo se encontra como instalar o Docker no Linux Mint e no Ubuntu
+
 ### Primeiro passo:
 _Linux,Ubuntu,..._
 * Antes de intalar o Docker, você tem que verificar se está usando a versão certa do Kernel linux
 * Docker foi designado a rodar no linux kernel versão 3.8 ou maior
 * Para verificar qual a versão de seu linux,use o seguinte comando:
-     * `uname -a`
+     * [_`uname -a`_]()
      * uname: esse método retorna informações do sistema linux
      * -a: é usado para verificar se a informação realmente foi entregue
      * A informação entregue será: 
@@ -25,14 +27,14 @@ _Linux,Ubuntu,..._
 ### Segundo passo:
 _Linux,Ubuntu,..._
 * Faça um update de seu sistema operacional:
-     * `sudo apt-get update`
+     * [_`sudo apt-get update`_]()
      * **sudo** serve para utilizar as permições de administrador para fazer a atualização
 
 
 ### Terceiro passo:
 _Ubuntu_
 * Agora nós iremos instalar os certificador requeridos para funcionar o site do Docker para fazer Download dos pacotes necessários do docker, que se pode fazer com o seguinte comando:
-    * `sudo apt-get install apt-transport-https ca-certificates`
+    * [_`sudo apt-get install apt-transport-https ca-certificates`_]()
 
 ### Quarto passo:
 _Linux,Ubuntu,..._
@@ -42,23 +44,21 @@ _Linux,Ubuntu,..._
 * Esse ID veio do keyserver hkp://ha.pool.sks-keyservers.net:80 e adiciona um adv keychain
 * Essa chave em particular é requerida para o download do pacotes do Docker
 * Para usar ela, use o seguinte comando:
-```shell
-sudo apt-key adv \ --keyserver hkp://ha.pool.sks-keyservers.net:80 \ --recv-keys 58118E89F3A912897C070ADBF76221572C52609D
-```
+
+[_`sudo apt-key adv \ --keyserver hkp://ha.pool.sks-keyservers.net:80 \ --recv-keys 58118E89F3A912897C070ADBF76221572C52609D`_]()
 
 ### Quinto passo:
 _Ubuntu_
 * Dependendo da versão do **ubuntu** que estiver usando, você tem que adicionar o site do docker.list para o apt package manager, para que se possa detectar os pacotes do Docker do Site do Docker e possa fazer download
 * Use o seguinte comando:
-```shell
-echo "deb https://apt.dockerproject.org/repo ubuntu-trusty main" | sudo tee /etc/apt/sources.list.d/docker.list
-```
+
+[_`echo "deb https://apt.dockerproject.org/repo ubuntu-trusty main" | sudo tee /etc/apt/sources.list.d/docker.list`_]()
 * **Faça um update como no passo 2**
 
 ### Sexto passo:
 _Ubuntu_
 * Se quiser verificar se o package manager está apontando para o repositório certo, utilize o seguinte comando:
-   * `apt-cache policy docker-engine`
+   * [_`apt-cache policy docker-engine`_]()
 * Na saida do código, tem que aparecer o link para https://apt.dockerproject.org/repo/
 * **No Final. faça um update como no passo 2**
 
@@ -66,43 +66,43 @@ _Ubuntu_
 _Linux_
 * No linux temos que dizer para onde o package maager tem que olhar
 * o Comando para o Linux é:
-    * `sudo apt-add-repository 'deb https://apt.dockerproject.org/repo ubuntu-xenial main'`
+    * [_`sudo apt-add-repository 'deb https://apt.dockerproject.org/repo ubuntu-xenial main'`_]()
 
 ### Setimo passo:
 _Ubuntu_
 * Se estiver usando o **Ubuntu**, você precisa baixar o pacote de imagem do linux para poder usar o aufs storage driver.
 * aufs storage driver é usado para novas versões de Docker
 * Para baixar,use o seguinte comando:
-    * `sudo apt-get install linux-image-extra-$(uname -r) linux-image-extra-virtual`
+    * [_`sudo apt-get install linux-image-extra-$(uname -r) linux-image-extra-virtual`_]()
 
 _Linux_
 * No linux usamos o seguinte comando:
-    * `sudo apt install linux-image-generic linux-image-extra-virtual`
-* Depois de instalado faça um **Reboot do sistema:** `sudo reboot`
+    * [_`sudo apt install linux-image-generic linux-image-extra-virtual`_]()
+* Depois de instalado faça um **Reboot do sistema:** [_`sudo reboot`_]()
 
 ### Oitavo passo:
 _Ubuntu_
 * Agora **Iremos baixar o Docker**
 * Para baixar o Docker usamos o seguinte comando:
-    * `sudo apt-get install -y docker-engine`
+    * [_`sudo apt-get install -y docker-engine`_]()
 * com esse comando ira baixar a imagem da docker-engine do docker website e irá instalar em seu sistema
 
 _Linux_
 * Para instalar no linux, iremos utilizar um comando diferente
 * No linux não só salva mas tambem inicia um daemon e o mantem ativo onde ele sempre inicia quando fizer boot
 * O seguinte comando irá baixar o Docker:
-    * `sudo apt install docker-engine`
+    * [_`sudo apt install docker-engine`_]()
 
 ### Nono passo: Testando o Docker
 
 * Agora iremos verificar se conseguimos baixar e qual a versão de nosso Docker
 * utilizamos o seguinte comando:
-    * `sudo docker version`
+    * [_`sudo docker version`_]()
 * Ele irá entregar as informações do cliente e do servidor
 
 * Se deseja testar um container em nosso Docker, iremos testar um container hello-world
 * Para rodar para verificar se esta funcionando:
-    * `sudo docker run hello-world`
+    * [_`sudo docker run hello-world`_]()
 * se aparecer uma mensagem de boas vindas, está funcionando! 
 * Para saber mais informações do docker, utilize o seguinte comando:
-     * `sudo docker info`
+     * [_`sudo docker info`_]()
