@@ -10,6 +10,10 @@
 * docker images mostram todas as imagens dentro do sistema
 * como baixar a imagem do ubuntu 16.04 dentro do seu docker:
     * sudo docker run -it ubuntu:16.04
+* como rodar a imagem do ubuntu dentro do docker:
+    * sudo docker run -it ubuntu:16.04
+
+
 * docker container ls lista todos os containers e informações dele
 * Voce baixa uma imagem e o que roda é um container dessa imagem
 * para se conectar de volta no container:
