@@ -9,9 +9,9 @@
 * todos os comandos de um sistema operacional funcionam dentro de um container
 * docker images mostram todas as imagens dentro do sistema
 * como baixar a imagem do ubuntu 16.04 dentro do seu docker:
-    * sudo docker run -it ubuntu:16.04
+    * sudo docker run -ti ubuntu:16.04
 * como rodar a imagem do ubuntu dentro do docker:
-    * sudo docker run -it ubuntu:16.04
+    * sudo docker run -ti ubuntu:16.04
 
 
 * docker container ls lista todos os containers e informações dele
