@@ -1,14 +1,14 @@
 # Bem vindo a wiki de Informações de Docker
-![Docker gif](https://maraaverick.rbind.io/banners/nyan_docker_whale_gfycat.gif)
-
+![Docker gif](https://github.com/F4NT0/Docker_Info/wiki/imagens/docker.gif)
 ### Páginas desta Wiki:
 * [Instalação de Docker no Linux](https://github.com/F4NT0/Docker_Info/wiki/docker_linux)
 * [Docker HUB](https://github.com/F4NT0/Docker_Info/wiki/docker_hub)
 * [Containers do Docker](https://github.com/F4NT0/Docker_Info/wiki/container_docker)
+* [Comandos de CLI de docker](https://github.com/F4NT0/Docker_Info/wiki/cli_docker)
 
 ## O que é Docker?
 * Docker é uma ferramenta para criar e manter _containers_, ele é responsável por armazenar vários serviços de forma isolada do sistema Operacional do "Host"
-* Esses serviços podem ser um Servidor Wev,banco de dados,aplicações,etc...
+* Esses serviços podem ser um Servidor Web,banco de dados,aplicações,etc...
 * o _Back-end_ de um docker é baseado em **LXC**(LinuX Containers)
 * **LXC** é uma especie de virtualização bastante leve, pois não faz uso de uma emulação ou suporte para um Hardware
 * LXC proporciona a execução de vários sistemas Linux de forma isolada(de onde vem a palavra _Container_)
