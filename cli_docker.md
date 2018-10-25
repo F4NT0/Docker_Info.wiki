@@ -1,3 +1,7 @@
+[Retornar](Home)
+|---|
+
+
 ### Comandos de Docker por Linha de Comando
 
 * Baixando um imagem e iniciando um Container
@@ -29,6 +33,11 @@ Comando | Descrição
     * `$(pwd)` é um comando para pegar todo o caminho onde voce esta no terminal
     * `dirHost` é o diretório que deseja mandar para dentro do container
     * `dirContainer` é o diretório que deseja conectar dentro do container
+
+* Deletando um Container,uma imagem e um volume
+    * [_`docker container rm nomeContainer`_]()
+    * [_`docker container rm nomeImagem`_]()
+    * [_`docker container rm nomeVolume`_]() 
 
 
 ## Docker Deamon
