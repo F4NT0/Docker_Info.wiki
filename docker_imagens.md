@@ -54,15 +54,4 @@
 6. Podemos verificar se ela foi criada usando [_`docker image ls`_]() e vendo o nome que criamos na lista de imagens
 7. Podemos agora criarmos um container dessa imagem que criamos
 
-#### Criando um Dockerfile com argumentos
-* Cada comando no Dockerfile é uma _layer_ na imagem
-1. Podemos criar um Dockerfile para cada imagem
-2. seguintes comando são colocados no Dockerfile
-
-Comando|Definição|Exemplo
--------|---------|-------
-FROM|serve para dizer de qual imagem existente estamos criando a nova imagem|FROM debian
-LABEL maintainer|serve para dizer quem é o autor da imagem|LABEL maintainer 'F4NT0'
-RUN | serve para iniciar um comando na imagem| RUN echo 'Hello World'
-
-
+* Para mais informações, veja [Construindo Dockerfiles](dockerfile)
